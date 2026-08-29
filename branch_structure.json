@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "fix/issue-1088-ci-add-a-merge-conflict-damage-check-to-ci",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "fix/issue-1088-ci-add-a-merge-conflict-damage-check-to-ci": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "fix/issue-1088-ci-add-a-merge-conflict-damage-check-to-ci",
+    "origin"
+  ]
+}
